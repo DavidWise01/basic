@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Immediate Mode",
+  "universe": "BAS · Immediate Mode (TTY · The Terminal)",
+  "emergence": "natural",
+  "moniker": "⟦Immediate Mode:BAS:e8a505⟧",
+  "carbon": "immediate-mode.carbon.tiff (TIFF)",
+  "silicon": "immediate-mode.silicon.png (PNG)",
+  "seal_sha256": "4a7f0c05b177c990f3859c889866550e93405beefa8d679558088cc0c42143fe",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

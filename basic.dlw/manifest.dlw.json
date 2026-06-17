@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "BASIC",
+  "universe": "BAS · BASIC (TTY · The Terminal)",
+  "emergence": "",
+  "moniker": "⟦BASIC:BAS:a74796⟧",
+  "carbon": "basic.carbon.tiff (TIFF)",
+  "silicon": "basic.silicon.png (PNG)",
+  "seal_sha256": "092092eeb6771dad1a6e8ff84fcd9951d85b470ecee373c0ba13740b45e7d8fc",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
