@@ -13,9 +13,9 @@
   "attribution": "ROOT0-ATTRIBUTION-v1.0",
   "chain": {
     "index": 709,
-    "prev": "179834dec89513958d55a93bab9d9035c00a62cda4491e8b9b984a45e29de689",
-    "link": "c43ec8116a6bdf14cff6d3368865d7871ada6befadfe7e5da0f53f17dcf2e85c",
-    "head": "13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2",
+    "prev": "bb50d6f44952ec4dfdeb8b6a4a3d8c5c5de7f3c7166ce77f7cf72ce9d35af617",
+    "link": "67dcc101f77fda4e68fdc17916dd5e5c31011c32f29713726a6eaa0f6a9a58b5",
+    "head": "f7444724835fd968bd2eac85811f9fa823a18d20a57907b4fade8d96b70b5409",
     "chain": "ROOT0-DLW-CHAIN-v1"
   }
 }
